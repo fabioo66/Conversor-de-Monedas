@@ -1,3 +1,5 @@
+package backend.model;
+
 import java.util.Map;
 
 public record Currency(String result,
